@@ -7,4 +7,5 @@ Welcome to the laravelstarter wiki!
 3. `cp .env.example .env`
 4. `php artisan key:generate`
 5. set up your database configuration at .env file
-6. Laravel file and database drivers doesn't support tags. (Cache tags it's [Zizaco/entrust](https://github.com/Zizaco/entrust) requirments). Therefore change CACHE_DRIVER (=array or another cache tools) at .env
+6. Laravel file and database cache drivers doesn't support tags. (Cache tags it's [Zizaco/entrust](https://github.com/Zizaco/entrust) requirments). Therefore change CACHE_DRIVER (=array or another cache tools) at .env
+7. `php artisan migrate`
