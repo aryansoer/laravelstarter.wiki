@@ -9,3 +9,4 @@ Welcome to the laravelstarter wiki!
 5. set up your database configuration at .env file
 6. Laravel file and database cache drivers doesn't support tags. (Cache tags it's [Zizaco/entrust](https://github.com/Zizaco/entrust) requirments). Therefore change CACHE_DRIVER (=array or another cache tools) at .env
 7. `php artisan migrate`
+8. `php artisan db:seed --class=RolesTableSeeder`
